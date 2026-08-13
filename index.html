@@ -74,12 +74,6 @@
     left:32px;
   }
 
-  .corner.tr{
-    top:28px;
-    right:32px;
-    text-align:right;
-  }
-
   .corner.bl{
     bottom:28px;
     left:32px;
@@ -98,11 +92,6 @@
     font-size:17px;
     font-weight:600;
     color:#fff;
-  }
-
-  .role-tag{
-    font-size:11px;
-    color:var(--muted);
   }
 
   .hint-line{
@@ -257,6 +246,14 @@
   .panel li strong{
     color:var(--text);
     font-weight:600;
+  }
+
+  .panel li code{
+    background:rgba(0,207,232,0.12);
+    color:var(--h2);
+    padding:1px 5px;
+    border-radius:4px;
+    font-size:0.92em;
   }
 
   .panel a{
@@ -476,10 +473,6 @@
       --size:min(84vmin,430px);
     }
 
-    .corner.tr{
-      display:none;
-    }
-
     .panel-finSight{
       padding:24px;
       gap:8px;
@@ -505,15 +498,9 @@
     <div class="name">Ziya M Soudagar</div>
   </div>
 
-  <div class="corner tr">
-    <div class="role-tag">
-      Open to Product &amp; Design roles
-    </div>
-  </div>
-
   <div class="corner bl">
     <div class="hint-line">
-      <b>drag</b> to spin · <b>click</b> a face to open
+      <b>drag</b> to spin &middot; <b>click</b> a face to open
     </div>
   </div>
 
@@ -539,7 +526,7 @@
       step:'Ziya M Soudagar',
       h:'I build from problems, not technologies.',
       items:[
-        'Most of my projects start with something I find frustrating, inefficient, or worth fixing — then become products through design, engineering, and AI. I like figuring out what should exist, why it should exist, and then building it.'
+        'Most of my projects start with something I find frustrating, inefficient, or worth fixing &mdash; then become products through design, engineering, and AI. I like figuring out what should exist, why it should exist, and then building it.'
       ]
     },
 
@@ -554,13 +541,13 @@
       h:'FinSight AI doesn&rsquo;t just flag fraud. It explains itself &mdash; and knows when to stay quiet.',
 
       items:[
-        'Designed the full system architecture and product logic myself &mdash; a hybrid detector blending a weighted rule engine (merchant verification, MCC risk codes, category risk, income ratio) with an Isolation Forest model. No single signal can flag a transaction; it always takes two or more.',
+        'Designed the full system myself &mdash; a hybrid detector blending a weighted rule engine (merchant verification, MCC risk, category risk, income ratio) with an Isolation Forest model; no single signal alone can flag a transaction.',
 
-        'Extended it with a RAG-grounded AI agent that explains every flag in plain language for the analyst reviewing it &mdash; citing only the retrieved policy evidence, and instructed to abstain instead of guessing when that evidence is weak.',
+        'Extended it with a RAG-grounded agent that explains flags from retrieved policy evidence and abstains when that evidence is weak &mdash; exposed via a real <strong>MCP server</strong> (<code>check_transaction</code>, <code>explain_flag</code>) with response caching.',
 
-        '<strong>Proof:</strong> 100% precision and 100% recall against injected fraud cases, verified on the live deployment. A $5,000 charge filed under &ldquo;Other&rdquo; from an unverified merchant &mdash; caught instantly at a 96% risk score.',
+        '<strong>Proof:</strong> 100% precision and recall on injected fraud cases. A $5,000 &ldquo;Other&rdquo; charge from an unverified merchant &mdash; flagged instantly at 96% risk.',
 
-        'Built an 8-case eval harness to test the agent itself &mdash; 4 real multi-factor fraud flags, plus 4 cases engineered to sit just under the real flag threshold, checking whether it stays grounded and knows when not to answer.',
+        'Built an 8-case eval harness &mdash; 4 real fraud flags, 4 near-threshold cases &mdash; testing whether the agent stays grounded and knows when not to answer.',
 
         '<a href="https://github.com/z1taz/FINSIGHTAI" target="_blank" rel="noopener">View the code &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://finsight-frontend-7awr.onrender.com" target="_blank" rel="noopener">Try it live &rarr;</a>'
       ],
@@ -625,10 +612,10 @@
       h:'What I build in.',
 
       items:[
-        '<strong>React</strong>, HTML, CSS, JavaScript &mdash; interface, state, motion.',
-        'Python, FastAPI, SQL, PostgreSQL, Docker, Git.',
-        'Machine learning for real products. Published at <strong>IEEE CONECCT 2026</strong>.',
-        'Also built a <strong>Log Visualizer</strong> that turns dense synthesis reports into scored, interactive dashboards.'
+        '<strong>AI-native engineering:</strong> agents, RAG pipelines, MCP servers, eval harnesses &mdash; built and measured, not just described.',
+        '<strong>Product &amp; design tooling:</strong> Jira, Trello, Asana (IBM PM certified) for delivery; React, HTML, CSS, JavaScript for interfaces, motion, and state.',
+        'Python, FastAPI, SQL, PostgreSQL, Docker, Git &mdash; the backend and infra underneath all of it.',
+        'Machine learning for real products, published at <strong>IEEE CONECCT 2026</strong>; also built a Log Visualizer turning dense synthesis reports into scored dashboards.'
       ]
     },
 
